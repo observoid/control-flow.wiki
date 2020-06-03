@@ -22,3 +22,23 @@ An operation consists of a literal followed by an open parenthesis `(` followed 
 
 A scoop block is a literal followed by one or more iterations of the following:
 - An open brace `{` followed by zero, one or more expressions separated by semicolons `;`, followed by a close brace `}`
+
+## Syntax Sugar Level 1
+
+### Infix Operators
+
+- Sugar: ``(expression) `operator` (expression)``
+- Core Syntax: `` `operator`(expression, expression) ``
+- ***Note:*** Both operands **must** be parenthesized.
+
+### Scoop Clause
+
+- Sugar: `if { expression } { ... } else if { expression } { ... } else { ... }`
+- Core Syntax: `if { expression } { ... } { else { if { expression } { ... } { else { ... } } } }`
+- Grammar: `<literal> ( <scoop> | <literal> )* <scoop>`
+
+### Scoop Label
+
+- Sugar: `label {one}: ...; label {two}: ...;`
+- Core Syntax: `label {one} { ...; label {two} { ...; } }`
+- **Note:** The implicit scoop following the `:` continues until either the end of the enclosing scoop, or the program.
