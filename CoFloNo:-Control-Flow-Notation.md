@@ -1,4 +1,4 @@
-**CoFloyd** (pronounced /ˈkoʊflɔɪd/) is a generic pseudocode grammar that is intended to express the structure of a program in a relatively compact form, both human-readable and machine-readable, but has no actual defined semantics. It can be thought of as a text-based data format in the vein of JSON, YAML and XML, but one designed specifically to describe program code.
+**CoFloNo** is a generic pseudocode grammar intended to express the structure of a program in a relatively compact form, to be both human-readable and machine-readable, without imposing defined semantics. It can be thought of as a text-based data format in the vein of JSON, YAML and XML, but one designed specifically to describe program code.
 
 ## Core Syntax Elements
 
