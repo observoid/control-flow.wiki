@@ -33,8 +33,34 @@ A scoop block is a literal followed by one or more iterations of the following:
 
 ### Scoop Clause
 
-- Sugar: `if { expression } { ... } else if { expression } { ... } else { ... }`
-- Core Syntax: `if { expression } { ... } { else { if { expression } { ... } { else { ... } } } }`
+- Sugar:
+
+        if { expression } {
+          ...
+        }
+        else if { expression } {
+          ...
+        }
+        else {
+          ...
+        }
+
+- Core Syntax:
+
+        if { expression } {
+          ...
+        } {
+          else {
+            if { expression } {
+               ...
+            } {
+              else {
+                ...
+              }
+            }
+          }
+        }
+
 - Grammar: `<literal> ( <scoop> | <literal> )* <scoop>`
 
 ### Scoop Label
